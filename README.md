@@ -45,7 +45,7 @@ A couple of shadcn/svelte components have been added: accordion and button.
 To add further components, go to the VSCode main search bar (CTRL+P) and type
 
 ```bash
->shadn
+>shadcn
 ```
 
 then select one among
@@ -53,6 +53,20 @@ then select one among
 ```bash
 shadcn/svelte: Add New Component
 shadcn/svelte: Add Multiple Components
+```
+
+### Documentation
+
+To read components docs and examples, go to the VSCode main search bar (CTRL+P) and type
+
+```bash
+>shadcn
+```
+
+then select
+
+```bash
+shadcn/svelte: Open Component Documentation
 ```
 
 ### Enviroment
@@ -63,7 +77,7 @@ The default CLI setting have been applied and are saved in the Config file compo
 To change any of them, go to the VSCode main search bar (CTRL+P) and type
 
 ```bash
->shadn
+>shadcn
 ```
 
 then select
