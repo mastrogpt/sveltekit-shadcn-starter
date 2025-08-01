@@ -1,6 +1,8 @@
 <script  lang="ts">
     import { onMount } from "svelte";
     import * as Accordion from "$lib/components/ui/accordion/index.js";
+    import { Button } from "$lib/components/ui/button/index.js";
+    import GitBranchIcon from "@lucide/svelte/icons/git-branch";
 
     let message = $state("Loading...");
     let name = $state("");
@@ -24,6 +26,7 @@
 <form>
 <input type="input" bind:value={name} placeholder="Enter your name A" />
 <button onclick={hello}>Send</button>
+
 <Accordion.Root type="single">
   <Accordion.Item value="item-1">
     <Accordion.Trigger>Is it accessible?</Accordion.Trigger>
@@ -32,4 +35,22 @@
     </Accordion.Content>
   </Accordion.Item>
 </Accordion.Root>
+
+<Button>Button</Button>
+
+<Button variant="secondary">Secondary</Button>
+
+<Button variant="destructive">Destructive</Button>
+
+<Button variant="outline">Outline</Button>
+
+<Button variant="ghost">Ghost</Button>
+
+<Button variant="link">Link</Button>
+
+<Button variant="outline" size="sm">
+    <GitBranchIcon />
+    Login with Email
+</Button>
+
 </form>
