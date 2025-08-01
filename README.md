@@ -36,3 +36,53 @@ npm run build
 You can preview the production build with `npm run preview`.
 
 > To deploy your app, you may need to install an [adapter](https://svelte.dev/docs/kit/adapters) for your target environment.
+
+## Shadcn
+
+### Components
+
+A couple of shadcn/svelte components have been added: accordion and button.  
+To add further components, go to the VSCode main search bar (CTRL+P) and type
+
+```bash
+>shadn
+```
+
+then select one among
+
+```bash
+shadcn/svelte: Add New Component
+shadcn/svelte: Add Multiple Components
+```
+
+### Enviroment
+
+Both the shadcn/svelte VSCode extensions (selemondev.vscode-shadcn-svelte) and the shadcn/svelte CLI are available in the devcontainer, as much as Tailwind, being it a prerequisite.
+
+The default CLI setting have been applied and are saved in the Config file components.json.  
+To change any of them, go to the VSCode main search bar (CTRL+P) and type
+
+```bash
+>shadn
+```
+
+then select
+
+```bash
+shadcn/svelte: Install CLI
+```
+
+#### Default settings
+◇  Which base color would you like to use? Slate  
+◇  Where is your global CSS file? (this file will be overwritten) src/app.css  
+◇  Configure the import alias for lib: $lib  
+◇  Configure the import alias for components: $lib/components  
+◇  Configure the import alias for ui: $lib/components/ui  
+◇  Configure the import alias for utils: $lib/utils  
+◇  Configure the import alias for hooks: $lib/hooks  
+◇  utils installed at src/lib/utils  
+◇  Stylesheet updated at src/app.css
+
+
+
+
