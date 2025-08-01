@@ -39,6 +39,12 @@ You can preview the production build with `npm run preview`.
 
 ## Shadcn
 
+### Devcontainer
+
+Both the shadcn/svelte VSCode extensions (selemondev.vscode-shadcn-svelte) and the shadcn/svelte CLI are available in the devcontainer, as much as Tailwind, being it a prerequisite.
+
+Actually, the shadcn/svelte CLI is installed upon the devcontainer build, asking for some user input; you may use the default settings and let it overwrite any file (in case of changes, git contains the previous version).
+
 ### Components
 
 A couple of shadcn/svelte components have been added: accordion and button.  
@@ -70,8 +76,6 @@ shadcn/svelte: Open Component Documentation
 ```
 
 ### Enviroment
-
-Both the shadcn/svelte VSCode extensions (selemondev.vscode-shadcn-svelte) and the shadcn/svelte CLI are available in the devcontainer, as much as Tailwind, being it a prerequisite.
 
 The default CLI setting have been applied and are saved in the Config file components.json.  
 To change any of them, go to the VSCode main search bar (CTRL+P) and type

@@ -24,7 +24,7 @@
 </script>
 <h1>{message}</h1>
 <form>
-<input type="input" bind:value={name} placeholder="Enter your name A" />
+<input type="input" bind:value={name} placeholder="Enter your name" />
 <button onclick={hello}>Send</button>
 
 <Accordion.Root type="single">
