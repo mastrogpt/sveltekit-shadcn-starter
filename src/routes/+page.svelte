@@ -4,6 +4,8 @@
     import { Button } from "$lib/components/ui/button/index.js";
     import GitBranchIcon from "@lucide/svelte/icons/git-branch";
 
+    import "../app.css";
+
     let message = $state("Loading...");
     let name = $state("");
     function hello() {
@@ -24,7 +26,7 @@
 </script>
 <h1>{message}</h1>
 <form>
-<input type="input" bind:value={name} placeholder="Enter your name" />
+<input type="input" bind:value={name} placeholder="$lib - Enter your name"/>
 <button onclick={hello}>Send</button>
 
 <Accordion.Root type="single">

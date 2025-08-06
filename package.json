@@ -35,6 +35,7 @@
 		"deploy": "npm run build"
 	},
 	"dependencies": {
-		"@sveltejs/adapter-static": "^3.0.8"
+		"@sveltejs/adapter-static": "^3.0.8",
+		"@tailwindcss/vite": "^4.1.11"
 	}
 }
